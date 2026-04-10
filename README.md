@@ -1,6 +1,4 @@
 
-This README is designed to be the "About Me" section of your GitHub profile. To use it, create a new public repository named jayesh5103 and paste this content into the README.md file.
-
 Hi there, I'm Jayesh Patil! 👋
 I am a Software Developer and BCA (Science) student based in Nashik, Maharashtra. I specialize in building responsive web applications and solving complex problems through clean, efficient code.
 +4
