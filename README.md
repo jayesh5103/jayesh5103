@@ -61,6 +61,7 @@ A mobile-first smart city waste collection and real-time vehicle tracking simula
 
 - 💼 **LinkedIn:** [linkedin.com/in/jayeshkaklij](linkedin.com/in/jayeshkaklij)
 - 📧 **Email:** [jayeshkaklij5103@gmail.com](mailto:jayeshkaklij5103@gmail.com)
+- 🪪 **portfolio** [https://jayesh5103.github.io/](https://jayesh5103.github.io/)
 - 📍 **Location:** Pune, Maharashtra, India
 
 > *"I strive to turn ideas into reality through code."*
